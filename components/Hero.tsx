@@ -4,59 +4,56 @@ import { Slide, Fade } from "react-awesome-reveal";
 
 export default function Hero() {
   return (
-    <div id="home" className=" bg-[#E9E0D7] scroll-mt-45">
-      <div className="max-w-screen-2xl  mx-auto grid grid-cols-1 md:grid-cols-2 gap-4">
-        {/* Text section */}
-        <div className="py-10 sm:py-24 px-6 order-2 ">
-          <div className="max-w-3xl mx-auto text-center">
-            <Fade duration={1000} direction="up">
-              <h1 className="text-4xl font-extrabold tracking-tight sm:text-6xl ">
-                Upgrade Your Hotel Rooms with
-                <br />
-                <span className="text-[#9E7A57]">Smart Order Application</span>
-              </h1>
-              <p className="mt-6 text-lg text-gray-700">
-                Sistem pemesanan modern berbasis QR untuk Hotel , Restoran &
-                Kos-Kosan Modern otomatis, cepat, dan langsung tersampaikan ke
-                Kasir , Chef atau Operator tanpa ribet.
-              </p>
-            </Fade>
-            <div className="mt-10 flex justify-center gap-4">
-              <Link href="https://wa.me/62895363076706?text=Halo%2C%20saya%20mau%20lihat%20demo%20aplikasinya">
-                <button className="px-6 py-3 rounded-lg bg-[#5C4733] text-white font-semibold text-sm sm:text-base hover:bg-[#9E7A57] transition">
-                  Contact Whatsapp
-                </button>
+    <section className="relative w-full h-screen overflow-hidden">
+      {/* Background Image */}
+      <Image
+        src="/images/hero1.jpeg" // ganti dengan gambar kamu
+        alt="Hero Background"
+        fill
+        priority
+        className="object-cover"
+      />
+
+      {/* Overlay */}
+      <div className="absolute inset-0 bg-black/50" />
+
+      {/* Content */}
+      <div className="relative z-10 h-full flex items-center">
+        <div className="container mx-auto px-6">
+          <Slide direction="up" triggerOnce>
+            <h1 className="text-4xl md:text-6xl font-bold text-white max-w-3xl leading-tight">
+              Kecap Tradisonal <br />
+              <span className="text-[#dda24e]">Miroso Klaten</span>
+            </h1>
+          </Slide>
+
+          <Fade delay={300} triggerOnce>
+            <p className="mt-6 text-lg md:text-xl text-gray-200 max-w-2xl">
+              Kecap manis tradisional khas Klaten yang diracik dengan resep
+              turun-temurun, menghadirkan rasa manis gurih alami untuk setiap
+              hidangan keluarga.
+            </p>
+          </Fade>
+
+          <Fade delay={600} triggerOnce>
+            <div className="mt-8 flex flex-wrap gap-4">
+              <Link
+                href="#pricing"
+                className="bg-[#dda24e] hover:bg-[#c8943f] text-black font-semibold px-8 py-4 rounded-xl transition"
+              >
+                Mulai Sekarang
               </Link>
-              <Link href="https://happy-living.untoxic.space">
-                <button className="px-6 py-3 rounded-lg border bg-[#5C4733] text-white text-sm sm:text-base font-semibold hover:bg-[#9E7A57] transition">
-                  Lihat Demo
-                </button>
+
+              <Link
+                href="#demo"
+                className="border border-white text-white hover:bg-white hover:text-black font-semibold px-8 py-4 rounded-xl transition"
+              >
+                Lihat Demo
               </Link>
             </div>
-          </div>
+          </Fade>
         </div>
-
-        {/* Image section */}
-        <Fade
-          delay={1e3}
-          duration={1000}
-          cascade
-          damping={1e-1}
-          direction="down"
-        >
-          <div className="py-10 sm:py-10 px-5 mx-auto order-1">
-            <Image
-              src="/kaka.png"
-              width={900}
-              height={900}
-              alt="Hero Illustration"
-              quality={100}
-              className="object-contain"
-            />
-          </div>
-        </Fade>
       </div>
-      <div className=""></div>
-    </div>
+    </section>
   );
 }

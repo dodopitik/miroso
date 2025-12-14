@@ -1,19 +1,16 @@
-import About from "@/components/About";
-import ArchanaPage from "@/components/ArchanaPage";
-import Flow from "@/components/Flow";
 import Hero from "@/components/Hero";
-import Marquee from "@/components/Marquee";
-import PricingCarousel from "@/components/PricingCarousel";
-
+import StorySection from "@/components/StorySection";
+import WhyChooseUs from "@/components/WhyChooseUs";
+import ProductVariants from "@/components/ProductsVariant";
+import Testimonials from "@/components/Testimonials";
 export default function Home() {
   return (
     <>
       <Hero />
-      <Marquee />
-      <About />
-      <Flow />
-      <ArchanaPage />
-      <PricingCarousel />
+      <StorySection />
+      <WhyChooseUs />
+      <ProductVariants />
+      <Testimonials />
     </>
   );
 }
